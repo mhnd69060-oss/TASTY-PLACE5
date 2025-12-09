@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Place an Order</title>
+    <link rel="icon" href="https://via.placeholder.com/16x16/b30000/FFFFFF?text=R" type="image/x-icon">
+    
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            background-color: #f4f4f4; 
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            width: 70%;
+            margin: 20px auto;
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #ccc;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #b30000;
+            border-bottom: 2px solid #b30000;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        /* Navigation Styles */
+        nav { margin-bottom: 15px; text-align: center; }
+        nav a {
+            margin: 0 8px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 5px;
+            display: inline-block;
+        }
+        nav a:hover { background-color: #eee; }
+
+        /* Form Styling */
+        form {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            background-color: #fff;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+        input[type="text"], 
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background-color: green;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        input[type="submit"]:hover {
+            background-color: darkgreen;
+        }
+        fieldset {
+            border: 1px solid #b30000;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <nav>
+           <a href="home.html">HOME</a>
+            <a href="aboutus.html">ABOUT US</a>
+            <a href="menu.html">MENU</a>
+            <a href="specials.html">SPECIALS</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="reviews.html">REVIEWS</a>
+            <a href="order.html">ORDER</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+        <hr>
+
+        <h1>PLACE YOUR ORDER</h1>
+
+        <form action="#" method="POST">
+            
+            <fieldset>
+                <legend>Your Details</legend>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="full_name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email_address" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="text" id="phone" name="phone_number">
+            </fieldset>
+
+            <fieldset>
+                <legend>Order Selection</legend>
+                <label for="item">Choose Item:</label>
+                <select id="item" name="item_selection">
+                    <option value="burger">Classic Beef Burger</option>
+                    <option value="wrap">Chicken Wrap</option>
+                    <option value="fries">French Fries</option>
+                </select>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+
+                <label>Delivery Option:</label>
+                <input type="radio" id="delivery" name="delivery_type" value="delivery">
+                <label for="delivery" style="display:inline;">Delivery</label><br>
+                
+                <input type="radio" id="pickup" name="delivery_type" value="pickup">
+                <label for="pickup" style="display:inline;">Pickup</label>
+            </fieldset>
+
+            <label for="notes">Special Notes:</label>
+            <textarea id="notes" name="special_notes" rows="4"></textarea>
+
+            <input type="submit" value="Submit Order">
+        </form>
+    </div>
+
+</body>
+</html>

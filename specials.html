@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daily Specials</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            background-color: #f4f4f4; 
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            width: 70%;
+            margin: 20px auto;
+            background-color: white;
+            padding: 30px;
+            border: 1px solid #ccc;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        h1 {
+            color: #b30000;
+            border-bottom: 2px solid #b30000;
+            padding-bottom: 10px;
+            text-align: center;
+        }
+        /* Navigation Styles */
+        nav { margin-bottom: 15px; text-align: center; }
+        nav a {
+            margin: 0 8px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 5px;
+            display: inline-block;
+        }
+        nav a:hover { background-color: #eee; }
+
+        /* --- Specials CSS --- */
+        .special-box {
+            margin: 30px auto;
+            max-width: 500px;
+            border: 3px solid #b30000; 
+            padding: 25px;
+            background-color: #fff0f0;
+            box-shadow: 0 0 10px rgba(179, 0, 0, 0.5);
+        }
+        .special-box h2 {
+            color: #b30000;
+            margin-top: 0;
+            font-size: 24px;
+            border-bottom: 2px solid #b30000;
+            padding-bottom: 10px;
+        }
+        .special-box p {
+            font-size: 18px;
+            font-weight: bold;
+            color: green;
+        }
+        .special-box ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <nav>
+              <a href="home.html">HOME</a>
+            <a href="aboutus.html">ABOUT US</a>
+            <a href="menu.html">MENU</a>
+            <a href="specials.html">SPECIALS</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="reviews.html">REVIEWS</a>
+            <a href="order.html">ORDER</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+        <hr>
+
+        <h1>TODAY'S SPECIAL OFFERS</h1>
+
+        <div class="special-box">
+            <h2>The Student Combo!</h2>
+            <p>Only $15.00</p>
+            <ul>
+                <li>- 1 Classic Beef Burger</li>
+                <li>- 1 Small French Fries</li>
+                <li>- 1 Free Soft Drink</li>
+            </ul>
+        </div>
+
+        <div class="special-box" style="background-color: #ffffcc; border-color: orange; box-shadow: 0 0 10px rgba(255, 165, 0, 0.5);">
+            <h2>Family Feast Discount</h2>
+            <p style="color: blue;">Get 20% OFF any order over $50!</p>
+        </div>
+
+    </div>
+</body>
+</html>
